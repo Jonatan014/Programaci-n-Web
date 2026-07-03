@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Temperatura</title>
+    <link rel="stylesheet" href="css/ejercicio10.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h2>Convertidor</h2>
+
+        <label for="celsius">Grados Celsius:</label>
+        <input type="text" id="celsius" placeholder="Ej: 25">
+
+        <p class="error" id="mensajeError">Por favor, ingresa un número válido.</p>
+
+        <button onclick="convertir()">Convertir</button>
+
+        <label for="fahrenheit">Grados Fahrenheit:</label>
+        <input type="text" id="fahrenheit" readonly placeholder="Resultado">
+    </div>
+
+    <script src="js/ejercicio10.js"></script>
+</body>
+</html>
